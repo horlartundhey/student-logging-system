@@ -1,4 +1,7 @@
-# React + Vite
+# Student loggin class system
+
+Here's a link to it 
+https://luminous-centaur-a685d5.netlify.app/
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
